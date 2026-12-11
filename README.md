@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/logo.jpg" width="112" alt="羊毛信息手帐 Wool Club">
+  <img src="assets/social-preview-1280x640.png" width="100%" alt="羊毛信息手帐：每日羊毛清单，只收录可核验的官方优惠">
 </p>
 
 <h1 align="center">羊毛信息手帐 · Wool Club</h1>
